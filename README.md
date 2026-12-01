@@ -1,5 +1,7 @@
 # Identifier
 
+![Identifier mockup](https://raw.githubusercontent.com/Blackout-78/Identifier/main/docs/mockups/android.png)
+
 A private security and privacy checker for Android. Fully offline: no internet permission, nothing collected, everything stays on the phone.
 
 ## Tabs
